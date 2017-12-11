@@ -56,8 +56,12 @@
 
 ### ADMIN Page Access
 * Login as ADMIN/ADMIN
-* Below the Leagues Tab, there is a League Management Link
+* Below the Logout button, there is a League Management Link
 * You will see owned, joined and available Leagues
 * From here you can delete a League
 
-TODO: Add/edit/create/remove user
+### ADMIN User Administration
+* Login as ADMIN/ADMIN
+* Below the Logout button, there is a User Management Link
+* You will see the list of all users
+* From here you can delete Users by clicking on the delete button
