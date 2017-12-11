@@ -2,6 +2,8 @@
 
 [Project Webpage](https://webdev-dalmeida-harvin-project.herokuapp.com/)
 
+[HomePage](https://webdev-dalmeida-harvin-project.herokuapp.com/home)
+
 ## Testing Steps
 
 ### User Accesses other Users League and Team domains
