@@ -54,6 +54,12 @@
 * You can remove players from the pool by clicking remove Player
 * Clicking on the player name grants access to the Player API and the players recent matches
 
+### User can view other users
+* Select a User from either a League or Teams page (of a League)
+* From there you can see A user page as well as the teams owned by the user
+* By selecting User Alice -> Alice Team 1, You can see the comments made by other users on her team
+NOTE: ngx-quill editor is not working so you cant enter/edit comments, however the comments backend works!
+
 ### ADMIN Page Access
 * Login as ADMIN/ADMIN
 * Below the Logout button, there is a League Management Link
@@ -64,4 +70,11 @@
 * Login as ADMIN/ADMIN
 * Below the Logout button, there is a User Management Link
 * You will see the list of all users
-* From here you can delete Users by clicking on the delete button
+* From here you can delete/create Users by clicking on the delete button
+
+### Admin User Edit
+* Login as ADMIN/ADMIN
+* Below the Logout button, there is a User Management Link
+* You will see the list of all users
+* Select a user by clicking on it
+* You can update the user in the page by making changes and clicking update
