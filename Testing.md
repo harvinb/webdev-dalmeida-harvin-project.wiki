@@ -58,6 +58,7 @@
 * Select a User from either a League or Teams page (of a League)
 * From there you can see A user page as well as the teams owned by the user
 * By selecting User Alice -> Alice Team 1, You can see the comments made by other users on her team
+
 NOTE: ngx-quill editor is not working so you cant enter/edit comments, however the comments backend works!
 
 ### ADMIN Page Access
